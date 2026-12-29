@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>飛閱屏東陸蟹與海岸工程｜恆春半島 3D 地景地圖</title>
+<meta name="description" content="從恆春半島全景飛到港口溪、保力溪口與阿塱壹古道入口，用 3D 場景認識陸蟹降海釋幼與海岸工程的衝突與共存。">
+<meta name="theme-color" content="#0b1a22">
+<meta property="og:title" content="飛閱（屏東縣）陸蟹與海岸工程">
+<meta property="og:description" content="一趟月光下的 3D 飛行課：陸蟹媽媽要怎麼穿過馬路、護岸和高牆，走到海邊？">
+<meta property="og:image" content="assets/preview.jpg">
+<link rel="manifest" href="./manifest.json">
+<link rel="icon" href="./assets/icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="飛閱陸蟹">
+<link rel="stylesheet" href="./css/style.css">
+<script src="./vendor/gsap.min.js"></script>
+<script type="importmap">{ "imports": { "three": "./vendor/three.bundle.min.js" } }</script>
+</head>
+<body class="intro">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></symbol>
+<symbol id="i-pause" viewBox="0 0 24 24"><path d="M7 5h3.6v14H7zM13.4 5H17v14h-3.6z" fill="currentColor"/></symbol>
+<symbol id="i-next" viewBox="0 0 24 24"><path d="M6 6v12l8.5-6zM17 6v12"/></symbol>
+<symbol id="i-prev" viewBox="0 0 24 24"><path d="M18 6v12l-8.5-6zM7 6v12"/></symbol>
+<symbol id="i-home" viewBox="0 0 24 24"><path d="M10 3c5 1 4 5 5 9s-1 4 1 9c-3-1-5-2-6-5s-3-2-3-6 1-6 3-7z"/></symbol>
+<symbol id="i-sound" viewBox="0 0 24 24"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5zM15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></symbol>
+<symbol id="i-mute" viewBox="0 0 24 24"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5zM16 9.5l5 5M21 9.5l-5 5"/></symbol>
+<symbol id="i-gear" viewBox="0 0 24 24"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6.5C10 5 7 4.6 4 5v13c3-.4 6 0 8 1.5 2-1.5 5-1.9 8-1.5V5c-3-.4-6 0-8 1.5zM12 6.5v13"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11h-9l-4 3.5V16H4z"/></symbol>
+<symbol id="i-cam" viewBox="0 0 24 24"><path d="M4 8h3l1.5-2h7L17 8h3v10H4z"/><circle cx="12" cy="13" r="3.2"/></symbol>
+<symbol id="i-moon" viewBox="0 0 24 24"><path d="M19 14.5A8 8 0 0 1 9.5 5 8 8 0 1 0 19 14.5z"/></symbol>
+<symbol id="i-road" viewBox="0 0 24 24"><path d="M8 4L4 20M16 4l4 16M12 5v3M12 11v3M12 17v3"/></symbol>
+<symbol id="i-frag" viewBox="0 0 24 24"><path d="M4 4h7l-2 6H4zM14 4h6v7l-7-2zM4 13h6l1 7H4zM14 13l6 1v6h-5z"/></symbol>
+<symbol id="i-sim" viewBox="0 0 24 24"><path d="M12 4v16M6 20h12M4 8h16M4 8l-2 6h5zM20 8l-3 6h5z"/></symbol>
+<symbol id="i-map" viewBox="0 0 24 24"><path d="M4 6l5-2 6 2 5-2v14l-5 2-6-2-5 2zM9 4v14M15 6v14"/></symbol>
+<symbol id="i-crab" viewBox="0 0 32 24"><path d="M9 13c0-4 3.5-6 7-6s7 2 7 6-3.5 6-7 6-7-2-7-6zM13.5 7V4.5M18.5 7V4.5M9 11C6 10 4 8 4.5 4.5L7 7l1.5-3M23 11c3-1 5-3 4.5-6.5L25 7l-1.5-3M9.5 15L5 16.5M10.5 17L7 20.5M22.5 15l4.5 1.5M21.5 17l3.5 3.5"/></symbol>
+</defs></svg>
+
+<canvas id="scene" tabindex="0" aria-label="恆春半島 3D 場景，可拖曳旋轉、滾輪縮放"></canvas>
+<div id="labels"></div>
+<div id="veil" aria-hidden="true"></div>
+
+<section id="intro" aria-labelledby="intro-t">
+  <div class="intro-in">
+    <h1 id="intro-t"><span>飛閱</span>陸蟹與海岸工程</h1>
+    <p>月圓的夜晚，屏東恆春半島的陸蟹媽媽要走到海邊。牠的路上，多了馬路、護岸和高牆。</p>
+    <div class="load" id="load"><div class="bar"><i id="load-bar"></i></div><span id="load-t" role="status">準備中…</span></div>
+    <div class="go" id="go" hidden>
+      <button class="btn main" id="b-tour"><svg><use href="#i-play"/></svg>開始語音飛閱</button>
+      <button class="btn" id="b-free">自由探索</button>
+    </div>
+    <p class="fine">導覽約 12 分鐘，會播放聲音，隨時可以暫停。</p>
+  </div>
+</section>
+
+<header id="top">
+  <button id="brand" title="回到恆春半島全景"><b>飛閱陸蟹</b><span>屏東恆春半島</span></button>
+  <nav id="nav" aria-label="飛往場域"></nav>
+  <div class="tools">
+    <button class="ic" id="b-learn" title="學習手冊"><svg><use href="#i-book"/></svg><span>手冊</span></button>
+    <button class="ic" id="b-sound" title="開關環境音"><svg><use href="#i-sound"/></svg></button>
+    <button class="ic" id="b-gear" title="設定"><svg><use href="#i-gear"/></svg></button>
+  </div>
+</header>
+
+<aside id="card" aria-label="場域說明">
+  <button class="grab" id="card-grab" aria-label="展開或收合說明"></button>
+  <div class="ch"><span id="c-place"></span><h2 id="c-name"></h2></div>
+  <div id="c-states" class="seg" role="group" aria-label="切換工程狀態"></div><p id="c-note" class="note"></p>
+  <div class="tabs" role="tablist"><button role="tab" data-t="know">認知</button><button role="tab" data-t="belief">信念</button><button role="tab" data-t="acts">行動</button></div>
+  <div id="c-body" role="tabpanel"></div>
+</aside>
+
+<aside id="dash" aria-label="即時儀表板">
+  <div id="dash-tabs" role="group" aria-label="儀表板"></div>
+  <div id="dash-panel"><header><h2 id="dash-title"></h2><button class="ic" id="dash-x" aria-label="關閉儀表板"><svg><use href="#i-close"/></svg></button></header><div id="dash-body"></div></div>
+</aside>
+
+<div id="pip" hidden><header><span id="pip-t">監測相機</span><button class="ic" id="pip-x" aria-label="關閉相機畫面"><svg><use href="#i-close"/></svg></button></header><canvas id="pip-c" width="360" height="216"></canvas><div class="pf"><span id="pip-i"></span><button class="chip" id="pip-n">換下一台</button></div></div>
+
+<section id="talk" hidden aria-live="polite"><button class="ic" id="talk-x" aria-label="結束對話"><svg><use href="#i-close"/></svg></button><h3 id="talk-n"></h3><p id="talk-p"></p><div id="talk-q"></div></section>
+
+<footer id="player">
+  <div id="sub" aria-live="polite"><b id="sub-t"></b><p id="sub-p"></p></div>
+  <div class="pc">
+    <button class="ic" id="p-prev" aria-label="上一站"><svg><use href="#i-prev"/></svg></button>
+    <button class="ic play" id="p-play" aria-label="播放導覽"><svg><use href="#i-play"/></svg></button>
+    <button class="ic" id="p-next" aria-label="下一站"><svg><use href="#i-next"/></svg></button>
+    <div id="dots" role="group" aria-label="導覽進度"></div>
+    <button class="chip" id="p-exit">自由探索</button>
+  </div>
+</footer>
+
+<dialog id="modal"><header><h2 id="md-t"></h2><button class="ic" id="md-x" aria-label="關閉"><svg><use href="#i-close"/></svg></button></header><div id="md-tabs" class="tabs"></div><div id="md-b"></div></dialog>
+<div id="toast" role="status"></div>
+<noscript><p style="position:fixed;inset:40% 0 auto;text-align:center;color:#fff">這個網站需要開啟 JavaScript 才能顯示 3D 場景。</p></noscript>
+<script type="module" src="./js/main.js"></script>
+</body>
+</html>
