@@ -2,7 +2,9 @@
 
 從恆春半島全景，飛到滿州鄉港口溪、車城鄉保力溪口和牡丹鄉阿塱壹古道入口的互動式 3D 地景地圖。學生會看到陸蟹媽媽如何穿過馬路、護岸和高牆去海邊釋幼，並用**認知、信念、行動**三個層次思考人與陸蟹怎麼共存。
 
-![預覽](assets/preview.jpg)
+**線上網站：<https://buddhaists.github.io/kt-landcrabs/>**
+
+[![預覽](assets/preview.jpg)](https://buddhaists.github.io/kt-landcrabs/)
 
 - 純靜態網站，不需要編譯，也不需要後端伺服器
 - 函式庫、地形和字型都在專案裡，開過一次後可以離線使用（PWA）
