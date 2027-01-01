@@ -1,3 +1,4 @@
+/*! © 2026 David Kao｜CC BY-NC-ND 4.0｜https://creativecommons.org/licenses/by-nc-nd/4.0/deed.zh-hant */
 /** util.js — 數學、雜訊與幾何小工具 */
 import * as THREE from 'three';
 

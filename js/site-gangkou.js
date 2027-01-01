@@ -1,3 +1,4 @@
+/*! © 2026 David Kao｜CC BY-NC-ND 4.0｜https://creativecommons.org/licenses/by-nc-nd/4.0/deed.zh-hant */
 /** site-gangkou.js — 滿州鄉港口溪：版橋改善工程、護堤、友善網格棧道（海在東側） */
 import * as THREE from 'three';
 import { clamp, lerp, smooth, noise, fbm, polyDist, sampleLine, sweep, boxProfile, rng, rod, part, merge, Box, Cyl } from './util.js';

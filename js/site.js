@@ -1,3 +1,4 @@
+/*! © 2026 David Kao｜CC BY-NC-ND 4.0｜https://creativecommons.org/licenses/by-nc-nd/4.0/deed.zh-hant */
 /**
  * site.js — 場域共用引擎：可在「工程前／工程後／友善方案」間漸變的地形、植被、構造物、車流、人物，
  * 以及棲地連通度（最小阻力路徑）計算。

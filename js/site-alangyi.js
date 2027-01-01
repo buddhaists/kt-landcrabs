@@ -1,3 +1,4 @@
+/*! © 2026 David Kao｜CC BY-NC-ND 4.0｜https://creativecommons.org/licenses/by-nc-nd/4.0/deed.zh-hant */
 /** site-alangyi.js — 牡丹鄉旭海：阿塱壹古道入口水泥路與 75 公分擋土牆（海在東側） */
 import * as THREE from 'three';
 import { clamp, lerp, smooth, noise, fbm, polyDist, sampleLine, sweep, boxProfile, rng, rod, part, merge, Box, Cyl } from './util.js';

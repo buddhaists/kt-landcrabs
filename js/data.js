@@ -1,3 +1,4 @@
+/*! © 2026 David Kao｜CC BY-NC-ND 4.0｜https://creativecommons.org/licenses/by-nc-nd/4.0/deed.zh-hant */
 /** data.js — 教學內容：場域、人物對話、圖鑑、測驗、語音導覽與資料來源。要改文字，改這個檔案就好。 */
 export const NAV = [['overview', '半島全景'], ['gangkou', '港口溪'], ['baoli', '保力溪口'], ['alangyi', '阿塱壹入口']];
 

@@ -1,3 +1,4 @@
+/*! © 2026 David Kao｜CC BY-NC-ND 4.0｜https://creativecommons.org/licenses/by-nc-nd/4.0/deed.zh-hant */
 /**
  * narration.js — 語音導覽（Web Speech API，預設台灣華語 zh-TW）
  * 逐句朗讀，可暫停、續播、調速；裝置沒有中文語音時改用字幕計時播放。

@@ -1,3 +1,4 @@
+/*! © 2026 David Kao｜CC BY-NC-ND 4.0｜https://creativecommons.org/licenses/by-nc-nd/4.0/deed.zh-hant */
 /* 飛閱陸蟹 — 夜海深藍、月光黃、蟹殼橘 */
 @font-face { font-family: "LXGW Kai"; src: url("../assets/fonts/kai-subset.woff2") format("woff2"); font-weight: 700; font-display: swap; }
 :root { --ink: #0b1a22; --pan: rgba(12, 28, 37, .9); --pan2: rgba(255, 255, 255, .07); --line: rgba(190, 220, 225, .17); --tx: #eaf2f1; --tx2: #a9bfc3; --moon: #f6d98f; --crab: #ff8059; --sea: #56bdb2; --r: 14px; --head: "LXGW Kai", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif; --body: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif; --sb: env(safe-area-inset-bottom, 0px); }
@@ -11,7 +12,7 @@ button, input { font: inherit; color: inherit } button { background: none; borde
 .ic { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-width: 44px; height: 44px; border-radius: 11px } .ic:hover { background: rgba(255, 255, 255, .12) } .fine { font-size: 13px; line-height: 1.6; color: var(--tx2) } .row { display: flex; flex-wrap: wrap; gap: 7px; margin: 10px 0 }
 /* 開場 */
 #intro { position: fixed; inset: 0; z-index: 30; display: flex; align-items: center; padding: 0 clamp(22px, 7vw, 110px); background: linear-gradient(90deg, rgba(7, 18, 26, .86), rgba(7, 18, 26, .42) 55%, transparent 85%); transition: opacity .9s, visibility .9s } body:not(.intro) #intro { opacity: 0; visibility: hidden }
-.intro-in { max-width: 560px } #intro h1 { font-size: clamp(38px, 6.4vw, 74px); line-height: 1.14; margin-bottom: 18px; text-wrap: balance } #intro h1 span { display: block; color: var(--moon) } #intro p { font-size: 18px; max-width: 30em } #intro .fine { font-size: 14px; margin-top: 18px }
+.intro-in { max-width: 560px } #intro h1 { font-size: clamp(38px, 6.4vw, 74px); line-height: 1.14; margin-bottom: 18px; text-wrap: balance } #intro h1 span { display: block; color: var(--moon) } #intro p { font-size: 18px; max-width: 30em } #intro .fine { font-size: 14px; margin-top: 18px } #intro .lic { margin-top: 6px; max-width: none; text-wrap: balance } .lic a { color: inherit } .prog a { color: #9bdcd4 }
 .load { margin: 30px 0 0; min-height: 48px } .bar { height: 4px; border-radius: 4px; background: rgba(255, 255, 255, .18); max-width: 340px; overflow: hidden; margin-bottom: 8px } .bar i { display: block; height: 100%; width: 0; background: var(--moon); transition: width .3s } .go { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px }
 body.intro :is(#top, #card, #dash, #player, #labels) { opacity: 0; pointer-events: none; visibility: hidden }
 /* 上方導覽 */

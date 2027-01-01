@@ -1,3 +1,4 @@
+/*! © 2026 David Kao｜CC BY-NC-ND 4.0｜https://creativecommons.org/licenses/by-nc-nd/4.0/deed.zh-hant */
 /** dash.js — 即時儀表板：月相潮汐、路殺與背甲、棲地破碎化、防洪與生態模擬 */
 import { clamp, lerp, smooth } from './util.js';
 import { MONTHS, phaseOf, phaseName, moonLit, tideAt, dayPeak, releaseIndex, springNeap } from './env.js';

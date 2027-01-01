@@ -1,3 +1,4 @@
+/*! © 2026 David Kao｜CC BY-NC-ND 4.0｜https://creativecommons.org/licenses/by-nc-nd/4.0/deed.zh-hant */
 /** water.js — 海面與感潮河口：依地形高度貼圖計算水深、浪花與潮線 */
 import * as THREE from 'three';
 import { waterNormal } from './util.js';

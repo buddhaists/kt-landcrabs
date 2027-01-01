@@ -1,3 +1,4 @@
+/*! © 2026 David Kao｜CC BY-NC-ND 4.0｜https://creativecommons.org/licenses/by-nc-nd/4.0/deed.zh-hant */
 /**
  * crabs.js — 陸蟹族群模擬：出洞 → 降海 → 釋幼 → 回返，並與道路、車輛、牆面互動
  * 陸蟹在畫面中放大顯示，遠看時放大倍率更高，方便觀察。

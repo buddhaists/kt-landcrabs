@@ -1,3 +1,4 @@
+/*! © 2026 David Kao｜CC BY-NC-ND 4.0｜https://creativecommons.org/licenses/by-nc-nd/4.0/deed.zh-hant */
 /** audio.js — Tone.js 即時合成：海浪、夜間蟲鳴、車流、施工機具、雨聲與介面回饋音 */
 import { clamp } from './util.js';
 export class Ambience {

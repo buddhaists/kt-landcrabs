@@ -1,3 +1,4 @@
+/*! © 2026 David Kao｜CC BY-NC-ND 4.0｜https://creativecommons.org/licenses/by-nc-nd/4.0/deed.zh-hant */
 /** overview.js — 恆春半島立體地形（真實高程）、道路河流與三處場域信標 */
 import * as THREE from 'three';
 import { clamp, lerp, smooth, noise, fbm, sweep, canvasTex, rng } from './util.js';

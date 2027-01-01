@@ -74,6 +74,7 @@ python -m http.server 8000
 ├── sw.js                   離線快取
 ├── .nojekyll               讓 GitHub Pages 原樣發布檔案
 ├── README.md
+├── LICENSE                 CC BY-NC-ND 4.0 授權條款全文
 ├── css/style.css           版面與 RWD
 ├── js/
 │   ├── main.js             啟動、鏡頭、互動、導覽流程
@@ -98,6 +99,8 @@ python -m http.server 8000
 
 ## 五、修改內容
 
+本節供著作人維護網站使用。依授權條款，其他人不得修改本著作，見[第八節](#八授權與致謝)。
+
 - **改文字**：編輯 `js/data.js`。旁白在 `TOUR`，場域說明在 `SITES`，人物對話在 `TALK`。
 - **改導覽鏡頭**：`TOUR` 每一站的 `p` 是鏡頭位置，`l` 是觀看點，`t` 是 `[農曆月, 日, 時]`，`st` 是工程狀態（0、1、2）。
 - **更新線上版本**：修改後把 `sw.js` 的 `VERSION` 加一，使用者就會取得新檔案。
@@ -121,6 +124,23 @@ python -m http.server 8000
 - 陸蟹在畫面中放大約 3 倍以上，遠看時放大更多。人物為虛構角色。
 
 ## 八、授權與致謝
+
+© 2026 David Kao
+
+本網站（下列第三方素材除外）採用[創用 CC 姓名標示─非商業性─禁止改作 4.0 國際授權條款（CC BY-NC-ND 4.0）](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.zh-hant)，全文見 [LICENSE](LICENSE)。
+
+- 允許重製、散布、傳輸本著作
+- 必須標示著作人姓名「David Kao」
+- 不得為商業目的使用
+- 不得修改本著作
+
+建議標示方式：
+
+> 〈飛閱（屏東縣）陸蟹與海岸工程〉，David Kao，<https://buddhaists.github.io/kt-landcrabs/>，CC BY-NC-ND 4.0
+
+### 第三方素材
+
+以下素材不屬於上述授權範圍，各依原授權：
 
 - 地形：[Mapzen／AWS Terrain Tiles](https://registry.opendata.aws/terrain-tiles/)
 - 道路、河流、海岸線：© [OpenStreetMap](https://www.openstreetmap.org/copyright) 貢獻者，ODbL

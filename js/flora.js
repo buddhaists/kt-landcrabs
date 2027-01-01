@@ -1,3 +1,4 @@
+/*! © 2026 David Kao｜CC BY-NC-ND 4.0｜https://creativecommons.org/licenses/by-nc-nd/4.0/deed.zh-hant */
 /** flora.js — 海岸林植物：闊葉海岸樹、林投、海岸灌叢、草叢、蘆葦、礫石（全部以 InstancedMesh 繪製） */
 import * as THREE from 'three';
 import { rng, canvasTex, part, merge, rod, noise } from './util.js';

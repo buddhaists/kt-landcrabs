@@ -1,3 +1,4 @@
+/*! © 2026 David Kao｜CC BY-NC-ND 4.0｜https://creativecommons.org/licenses/by-nc-nd/4.0/deed.zh-hant */
 /**
  * env.js — 農曆、月相、潮汐、日夜光源與天空
  * 潮汐與釋幼指數是教學用簡化模型：滿月、新月大潮，半日潮週期 12.42 小時；並非潮汐表預報。

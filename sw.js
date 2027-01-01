@@ -1,8 +1,9 @@
+/*! © 2026 David Kao｜CC BY-NC-ND 4.0｜https://creativecommons.org/licenses/by-nc-nd/4.0/deed.zh-hant */
 /**
  * sw.js — 離線快取。安裝時預先快取全部檔案；連線時先取最新版本，離線時改用快取。
  * 修改網站內容後，把 VERSION 加一，舊快取就會清除。
  */
-const VERSION = 'v1', PREFIX = 'kt-landcrabs-', CACHE = PREFIX + VERSION;
+const VERSION = 'v2', PREFIX = 'kt-landcrabs-', CACHE = PREFIX + VERSION;
 const FILES = ['./', './index.html', './manifest.json', './css/style.css',
   ...['main', 'data', 'util', 'env', 'water', 'flora', 'models', 'crabs', 'site', 'site-gangkou', 'site-baoli', 'site-alangyi', 'overview', 'dash', 'narration', 'audio'].map(f => `./js/${f}.js`),
   './vendor/three.bundle.min.js', './vendor/gsap.min.js', './vendor/Tone.js',

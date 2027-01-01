@@ -1,3 +1,4 @@
+/*! © 2026 David Kao｜CC BY-NC-ND 4.0｜https://creativecommons.org/licenses/by-nc-nd/4.0/deed.zh-hant */
 /** site-baoli.js — 車城鄉保力溪口：濱海景觀公路、福安橋、龜山大橋、新街排水溝（海在西側） */
 import * as THREE from 'three';
 import { clamp, lerp, smooth, noise, fbm, polyDist, sampleLine, sweep, boxProfile, rng, rod, part, merge, Box, Cyl } from './util.js';

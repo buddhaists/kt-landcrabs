@@ -1,3 +1,4 @@
+/*! © 2026 David Kao｜CC BY-NC-ND 4.0｜https://creativecommons.org/licenses/by-nc-nd/4.0/deed.zh-hant */
 /** models.js — 人物、車輛、施工機具、交通錐、監測相機、房舍等程序化模型 */
 import * as THREE from 'three';
 import { part, merge, rod, Box, Cyl, Ball, canvasTex, rng } from './util.js';
